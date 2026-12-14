@@ -1,4 +1,4 @@
-# Srushti Chauhan Portfolio
+# Srushti Chauhan Portfolio - https://srushtichauhan.netlify.app/
 
 React + Vite + Tailwind CSS portfolio with responsive layout, animated project cards, dark/light theme toggle, live website previews and GitHub links.
 
