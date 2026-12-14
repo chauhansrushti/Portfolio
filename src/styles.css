@@ -153,4 +153,9 @@ body.tap-glitter:after{animation:tapGlitter .55s ease-out both}
  .section.visible .education-timeline .timeline:nth-child(3){animation-delay:160ms!important}
 }
 @media(prefers-reduced-motion:reduce){body.tap-glitter:after{animation-duration:.4s!important}}
+html,body{overflow-x:clip;scrollbar-width:thin;scrollbar-color:#a78bfa transparent}
+body.light-theme{background:#f5f4fa}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:#a78bfa;border-radius:999px}
 @media(prefers-reduced-motion:reduce){.hero .eyebrow,.hero h1,.portrait-stage,.hero h2,.hero .intro,.hero .actions,.hero>div:first-child>.muted{animation:contentFade .5s ease both!important}.hero h1{animation-delay:180ms!important}.portrait-stage{animation-delay:750ms!important}.hero h2{animation-delay:1350ms!important}.hero .intro{animation-delay:1550ms!important}.hero .actions{animation-delay:1750ms!important}.hero>div:first-child>.muted{animation-delay:1900ms!important}}
