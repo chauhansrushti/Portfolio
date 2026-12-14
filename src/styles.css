@@ -116,4 +116,41 @@ body.light-theme{--glitter-primary:#1d4ed8;--glitter-secondary:#2563eb;--glitter
 .hero .actions{animation-delay:2.4s}
 .hero>div:first-child>.muted{animation-delay:2.55s}
 .hero.motion-reset .eyebrow,.hero.motion-reset h1,.hero.motion-reset .portrait-stage,.hero.motion-reset h2,.hero.motion-reset .intro,.hero.motion-reset .actions,.hero.motion-reset>div:first-child>.muted{animation:none!important}
+.header-actions{display:flex;align-items:center;gap:8px}
+.menu-toggle{display:none}
+body:after{content:'';position:fixed;z-index:22;left:var(--tap-x,-100px);top:var(--tap-y,-100px);width:42px;height:42px;border-radius:50%;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.25);filter:drop-shadow(0 0 7px var(--glitter-glow));background:radial-gradient(circle at 50% 50%,var(--glitter-primary) 0 2px,transparent 3px),radial-gradient(circle at 18% 22%,var(--glitter-primary) 0 1.6px,transparent 2.4px),radial-gradient(circle at 78% 20%,var(--glitter-secondary) 0 1.6px,transparent 2.4px),radial-gradient(circle at 84% 74%,var(--glitter-primary) 0 1.6px,transparent 2.4px),radial-gradient(circle at 20% 82%,var(--glitter-secondary) 0 1.6px,transparent 2.4px),radial-gradient(circle at 50% 4%,var(--glitter-primary) 0 1.3px,transparent 2px)}
+body.tap-glitter:after{animation:tapGlitter .55s ease-out both}
+@keyframes tapGlitter{15%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%) scale(1.6) rotate(35deg)}}
+@media(max-width:620px){
+ header{height:64px;gap:8px}
+ header .brand{margin-right:auto}
+ header nav{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:10px;border:1px solid var(--line);border-radius:0 0 16px 16px;background:var(--surface);box-shadow:0 16px 30px #0002}
+ header nav.mobile-open{display:grid}
+ header nav a{min-height:44px;padding:12px 10px;border-radius:9px}
+ header nav a:hover{background:var(--surface2)}
+ .menu-toggle{display:flex;justify-content:center;width:40px;height:40px;padding:0}
+ .section{scroll-margin-top:70px}
+}
+@media(max-width:620px) and (prefers-reduced-motion:no-preference){
+ .hero h2{animation-delay:1.2s}
+ .hero .intro{animation-delay:1.35s}
+ .hero .actions{animation-delay:1.5s}
+ .hero>div:first-child>.muted{animation-delay:1.65s}
+ .section.visible .journey .timeline,.section.visible .education-timeline .timeline{animation-duration:.7s}
+ .section.visible .journey .timeline:nth-child(2),.section.visible .education-timeline .timeline:nth-child(2){animation-delay:220ms}
+ .section.visible .education-timeline .timeline:nth-child(3){animation-delay:440ms}
+ .project.reveal{transition-delay:calc(var(--i,0)*65ms)}
+}
+@media(max-width:620px) and (prefers-reduced-motion:reduce){
+ .hero h1{animation-delay:100ms!important}
+ .portrait-stage{animation-delay:400ms!important}
+ .hero h2{animation-delay:700ms!important}
+ .hero .intro{animation-delay:850ms!important}
+ .hero .actions{animation-delay:1000ms!important}
+ .hero>div:first-child>.muted{animation-delay:1150ms!important}
+ .section.visible .journey .timeline,.section.visible .education-timeline .timeline{animation-duration:.45s!important}
+ .section.visible .journey .timeline:nth-child(2),.section.visible .education-timeline .timeline:nth-child(2){animation-delay:80ms!important}
+ .section.visible .education-timeline .timeline:nth-child(3){animation-delay:160ms!important}
+}
+@media(prefers-reduced-motion:reduce){body.tap-glitter:after{animation-duration:.4s!important}}
 @media(prefers-reduced-motion:reduce){.hero .eyebrow,.hero h1,.portrait-stage,.hero h2,.hero .intro,.hero .actions,.hero>div:first-child>.muted{animation:contentFade .5s ease both!important}.hero h1{animation-delay:180ms!important}.portrait-stage{animation-delay:750ms!important}.hero h2{animation-delay:1350ms!important}.hero .intro{animation-delay:1550ms!important}.hero .actions{animation-delay:1750ms!important}.hero>div:first-child>.muted{animation-delay:1900ms!important}}
