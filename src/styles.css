@@ -127,7 +127,7 @@ body.tap-glitter:after{animation:tapGlitter .55s ease-out both}
  header.menu-open{z-index:10;background:rgba(18,16,30,.35);backdrop-filter:none}
  header.menu-open .brand,header.menu-open .header-actions>button:first-child{visibility:hidden}
  header.menu-open nav{z-index:12}
- header nav{position:fixed;top:0;right:0;bottom:0;left:auto;width:min(86vw,340px);height:100vh;height:100dvh;display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:82px 18px 24px;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-right:0;border-radius:20px 0 0 20px;background:var(--surface);box-shadow:-18px 0 60px #0003;transform:translateX(105%);visibility:hidden;transition:transform .32s cubic-bezier(.2,.7,.2,1),visibility .32s}
+ header nav{position:fixed;top:0;right:0;bottom:0;left:auto;width:min(55vw,340px);height:100vh;height:100dvh;display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:82px 18px 24px;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-right:0;border-radius:20px 0 0 20px;background:var(--surface);box-shadow:-18px 0 60px #0003;transform:translateX(105%);visibility:hidden;transition:transform .32s cubic-bezier(.2,.7,.2,1),visibility .32s}
  header nav.mobile-open{transform:translateX(0);visibility:visible}
  header nav a{min-height:54px;padding:14px;border-radius:11px;font-size:16px;font-weight:600;color:var(--fg)}
  header nav a:hover{background:var(--surface2)}
